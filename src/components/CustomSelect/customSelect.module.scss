@@ -1,0 +1,13 @@
+.select {
+    outline: none;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    font-weight: 200;
+
+    &:focus {
+        box-shadow: 0 0 3px black;
+    }
+}
