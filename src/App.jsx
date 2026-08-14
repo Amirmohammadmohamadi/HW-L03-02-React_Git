@@ -25,6 +25,7 @@ const App = () => {
     if (data) {
       setProducts(JSON.parse(data));
       setList(JSON.parse(data));
+      setCategories(["all", ...new Set(JSON.parse(data).map((item) => item.category))]);
     } else {
       fetch("https://fakestoreapi.com/products")
         .then((response) => response.json())
